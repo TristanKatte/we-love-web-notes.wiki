@@ -13,6 +13,6 @@ Zoek een creatieve community om deze vaardigheden te delen
 Streef vooruit met de nieuwste technologie binnen het vak
 
 ### Handige linkjes
-https://codepen.io/challenges
-https://cssbattle.dev
-https://100dayscss.com
+* https://codepen.io/challenges
+* https://cssbattle.dev
+* https://100dayscss.com
