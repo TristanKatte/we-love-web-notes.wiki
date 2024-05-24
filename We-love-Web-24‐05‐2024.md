@@ -52,8 +52,8 @@
 
 ### Links
 
-[Baan vinden](https://www.amazon.com/Land-Tech-Love-Pragmatic-Life/dp/1934356263)
-[CV's](https://thetechresume.com)
-[Interview prep](https://leetcode.com)
-[Interview prep](https://www.manning.com/books/grokking-algorithms)
-[Interview prep](https://dokumen.pub/de-coding-the-technical-interview-process.html)
+* [Baan vinden](https://www.amazon.com/Land-Tech-Love-Pragmatic-Life/dp/1934356263)
+* [CV's](https://thetechresume.com)
+* [Interview prep](https://leetcode.com)
+* [Interview prep](https://www.manning.com/books/grokking-algorithms)
+* [Interview prep](https://dokumen.pub/de-coding-the-technical-interview-process.html)
