@@ -4,8 +4,6 @@ Jad maakt cursussen voor online leren, zoals Javascript, Typescript etc.
 
 Simpel idee kan complex worden, bedrijf opbouwen duurt lang, niet eens zijn met alles.
 
-
-
 ## Build Business your way
 
 * Test de essence van je idee, zonder zachte rand
@@ -64,3 +62,68 @@ Simpel idee kan complex worden, bedrijf opbouwen duurt lang, niet eens zijn met 
 * Vrijheid
 * Automatisereing
 * Eigenwijs
+
+## Build your own company
+
+### Impostor syndrome
+* Twijfelen aan jezelf voor vaardigheden of accomplishments
+* fraude-syndroom
+* Kan je aan de grond houden, als het mild is
+
+**Dunning-Kruger effect**
+
+* Peak of mount stupid
+* Valley of despair
+* Slope of enlightenment
+* Plateau of sustainability
+
+* Zoek je balans
+* realiseren dat het een cyclus is
+
+### Company
+
+* Begin een kleine strijd
+* Makkelijker als het online is
+* Pas je aan naar de markt
+
+* Fondsen zo veel mogelijk vertragen
+* Er is pracht in de lelijke dingen.
+* Sla adverteren over
+
+* Gebruik je waarden en stijl naar jou behoeften
+* Doe iets waar je van houd en passie voor hebt
+
+
+## How do we learn more efficiently?
+
+**Wat doen we met "leren"?**
+
+* We halen informatie op
+* Pogingen doen voor een oplossing
+* We maken fouten
+* Korte pauzes uit frustratie
+* Ontvangen van feedback
+* zelf-assessment
+* Doelen stellen
+* Hulp zoeken
+* Lange pauzes (slapen & herstellen)
+
+**Lange termijn**
+
+* Reflecteren op voortgang
+* Gemotiveerd blijven
+* Begrijping doornemen
+* tijd goed besteden
+* meerdere hulpmiddelen gebruiken
+* samenwerken met anderen
+* vieren van doelen
+* opschrijven van voortgang
+* Anderen helpen 
+
+**Waarom is leren moeilijk**
+
+* Concepten hebben meerdere lagen
+* onderste lagen worden vergeten
+* Vereist een hoop empathie
+* Forceer jezelf om student te zijn door iets nieuws te leren
+
