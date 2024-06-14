@@ -127,3 +127,13 @@ Simpel idee kan complex worden, bedrijf opbouwen duurt lang, niet eens zijn met 
 * Vereist een hoop empathie
 * Forceer jezelf om student te zijn door iets nieuws te leren
 
+**Flashcards**
+
+* Helpen je herinneren wat je hebt geleerd
+* Herhalen het concept wat je hebt geleerd/aan het leren bent.
+
+* Je verkrijgt kennis
+* Het gaat van korte naar langetermijngeheugen
+
+* Pauzes nemen
+* Genoeg slaap
