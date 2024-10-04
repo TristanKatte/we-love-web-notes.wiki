@@ -24,3 +24,10 @@
 * scroll animaties
 * Hover animaties
 * Side animaties
+
+### Conclusie
+
+* Denk met animaties aan interacties met een origineel idee
+* Wees open minded
+* Vraag jezelf wat het brengt en vraag om feedback
+* Wees bereid om er veel tijd aan te besteden
