@@ -19,4 +19,8 @@
 * Ondersteun het narratief en zet de sfeer
 * audio helpt ook
 
-## 
+## Belangrijke animaties
+
+* scroll animaties
+* Hover animaties
+* Side animaties
