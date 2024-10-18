@@ -20,7 +20,7 @@
 
 ## Totstandkoming Portfolio
 
-* designers hebben limitaties met coderen
+* designers hebben limitaties met coderen en developers vice versa.
 * design oriented
 * eigen creativiteit loslaten
 
@@ -33,4 +33,5 @@
 * Is je eigen portfolio het slechtste product dat je ooit op gaat leveren?
 * Je bent 100% je eigen eerste klant van je portfolio
 
+* canvas element slecht voor accessibility
 * 
