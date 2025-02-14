@@ -22,4 +22,14 @@ Nu heeft Polypane een maandelijkse update. Er is altijd wel iets toe te voegen.
 
 De basis van Polypane is Electron. In 2015 was React een veradering voor andere frameworks die destijds al op de markt waren. In 2025 zou hij niet meer voor React kiezen, de backend stuurt events, de frontend stuurt events etc. 
 
+## Communicatie
+
+* React State
+* Inter Process Communication (ipc)
+* Message bus
+* Message Ports
+* Chrome Devtools protocol
+
+Komende zomer is Polypane 10 jaar oud. Voor Kilian is de rek er nog niet uit, hij heeft deze maand ook een nieuwe update uitgebracht. Hij vertelt ons om side-projects te doen, om het web mooier te maken.
+
 
