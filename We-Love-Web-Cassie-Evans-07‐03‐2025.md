@@ -18,6 +18,6 @@ Eases helpen de animaties iets soepeler te laten verlopen. Deze hebben ook een v
 
 Control methods zijn manieren om animaties te stoppen, pauzeren, omkeren of opnieuw opstarten. 
 
-## Helper Functions
+
 
 
