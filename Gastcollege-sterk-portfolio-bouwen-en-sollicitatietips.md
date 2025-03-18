@@ -35,6 +35,31 @@
 * Affordable price 
 * 
 
+Tips voor sollicitatie 
+
+* motivatie, duidelijke intro, waarom [bedrijf], 
+* datum in onderwerpregel
+* CV, persoonlijke gegevens, werkervaring, school en opleidingen, werkervaring plaatsen die heeft geholpen
+* Portfolio, selectie van beste werk, proces laten zien, tekst en uitleg per case, rol bij groepswerk, eigen stijl & vrij werk, 
+  inspiratiebronnen
+
+
+### Waar op letten?
+
+* oog voor detail
+* proces
+* durven/lef tonen
+* persoonlijke stijl
+* groeipotentie
+
+### Waar moet een goed portfolio aan doen?
+
+* kwaliteit, rationale die erachter zit
+* overtuiging, 3 tot 10 goede projecten die goed gepresenteerd worden
+* side-projects, wat heb je buiten je studie gedaan
+* niet hokjes gaan denken
+* belasting van ervaring hebben
+* geen smoesjes
 
 
 
