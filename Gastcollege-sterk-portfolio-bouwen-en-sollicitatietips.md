@@ -73,4 +73,8 @@ Tips voor sollicitatie
 * beinvloeden van elkaar
 * ga erop uit!
 
+### Social awareness
+
+* Je wordt onderzocht
+
 
