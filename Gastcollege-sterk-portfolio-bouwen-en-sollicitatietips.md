@@ -32,6 +32,9 @@
 
 * carefree quality
 * active partner 
-*
+* Affordable price 
+* 
+
+
 
 
