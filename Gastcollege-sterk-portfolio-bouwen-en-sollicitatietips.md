@@ -61,5 +61,16 @@ Tips voor sollicitatie
 * belasting van ervaring hebben
 * geen smoesjes
 
+### Waar op letten bij gesprek
+
+* durven kwetsbaar op te stellen
+* wat kan je nog niet, maar heb je zin in
+* meer eigen input
+
+### Inspiratie
+
+* elkaar uitdagen
+* beinvloeden van elkaar
+* ga erop uit!
 
 
